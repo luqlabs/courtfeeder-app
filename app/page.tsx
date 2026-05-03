@@ -71,8 +71,18 @@ export default function Home() {
               alt="Tennis Court" 
               className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-linear-to-br from-tennis-green/20 to-court-green/40 z-0"></div>
+            <div className="absolute inset-0 bg-linear-to-br from-tennis-green/40 to-court-green/60 z-0"></div>
             
+            {/* Visual QR Code Mockup */}
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 flex flex-col items-center">
+              <div className="bg-white p-3 md:p-4 rounded-3xl shadow-2xl transform transition-transform duration-500 group-hover:scale-110 flex flex-col items-center border-4 border-tennis-green">
+                <svg className="w-24 h-24 md:w-32 md:h-32 text-slate-900" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M3 11h8V3H3v8zm2-6h4v4H5V5zM3 21h8v-8H3v8zm2-6h4v4H5v-4zM13 3v8h8V3h-8zm6 6h-4V5h4v4zM13 13h2v2h-2zM15 15h2v2h-2zM13 17h2v2h-2zM17 17h2v2h-2zM19 19h2v2h-2zM15 19h2v2h-2zM17 13h2v2h-2zM19 15h2v2h-2z" />
+                </svg>
+                <div className="mt-2 text-xs font-black tracking-widest text-slate-900">SCAN ME</div>
+              </div>
+            </div>
+
             <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center w-full">
               <div className="bg-white/95 backdrop-blur px-6 py-3 rounded-full shadow-xl text-sm font-bold text-slate-800 flex items-center gap-3">
                 <span className="w-3 h-3 bg-tennis-green rounded-full animate-pulse shadow-[0_0_8px_#D4ED31]"></span>
