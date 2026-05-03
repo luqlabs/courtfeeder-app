@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-inter: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  
+  --color-tennis-green: #D4ED31;
+  --color-court-dark: #0F172A;
+  --color-court-green: #064E3B;
+  --color-off-white: #F9FAFB;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-off-white);
+    color: var(--color-court-dark);
+    font-family: var(--font-inter);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .pill-btn {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-full font-semibold transition-all duration-300;
+  }
+  .pill-btn-dark {
+    @apply bg-slate-900 text-white hover:bg-slate-800;
+  }
+  .pill-btn-primary {
+    @apply bg-[#D4ED31] text-slate-900 hover:bg-[#c2dc28];
+  }
+  .pill-btn-outline {
+    @apply bg-white border border-slate-200 text-slate-900 hover:border-slate-300 shadow-sm;
+  }
+  
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+}
